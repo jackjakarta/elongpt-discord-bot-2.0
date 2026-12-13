@@ -69,7 +69,7 @@ jobs:
     timeout-minutes: 10
     needs: build
     env:
-      HETZNER_FIREWALL: web-default-firewall
+      HETZNER_FIREWALL: no-access
 
     steps:
       - name: Set up Docker image tags
